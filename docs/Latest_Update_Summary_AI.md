@@ -1,6 +1,6 @@
 # Oracle Fusion Cloud AI-Tagged Features — Latest Update Summary
 
-_Generated from the current readiness snapshot (2026-11-26T16:31:31.488647+00:00)._
+_Generated from the current readiness snapshot (2026-11-29T15:13:40.760718+00:00)._
 
 ## Demand Management What's New 26D
 
