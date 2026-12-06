@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-05T15:17:40.421825+00:00",
+  "last_checked": "2026-12-06T15:21:07.181886+00:00",
   "items": [
     {
       "id": "https://docs.oracle.com/en/cloud/saas/readiness/erp/24a/fins24a/index.html",
@@ -258,24 +258,21 @@
       "title": "Financials What's New 27A",
       "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/index.html",
       "source": "ERP Readiness \u2013 All Releases (archive)",
-      "category": "Finance",
-      "description": "Oracle Fusion Cloud Financials 27A What's New"
+      "category": "Finance"
     },
     {
       "id": "https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/index.html",
       "title": "Project Management What's New 27A",
       "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/index.html",
       "source": "ERP Readiness \u2013 All Releases (archive)",
-      "category": "PPM",
-      "description": "Oracle Fusion Cloud Project Management 27A What's New"
+      "category": "PPM"
     },
     {
       "id": "https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ssfin27a/index.html",
       "title": "Self Service Financials What's New 27A",
       "url": "https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ssfin27a/index.html",
       "source": "ERP Readiness \u2013 All Releases (archive)",
-      "category": "Finance",
-      "description": "Oracle Fusion Cloud Self Service Financials 27A What's New"
+      "category": "Finance"
     },
     {
       "id": "https://docs.oracle.com/en/cloud/saas/readiness/scm/24a/demand24a/index.html",
@@ -870,56 +867,49 @@
       "title": "Demand Management What's New 27A",
       "url": "https://docs.oracle.com/en/cloud/saas/readiness/scm/27a/demand27a/index.html",
       "source": "SCM Readiness \u2013 All Releases (archive)",
-      "category": "SCM",
-      "description": "Oracle Fusion Cloud Demand Management 27A What's New"
+      "category": "SCM"
     },
     {
       "id": "https://docs.oracle.com/en/cloud/saas/readiness/scm/27a/inv27a/index.html",
       "title": "Inventory Management What's New 27A",
       "url": "https://docs.oracle.com/en/cloud/saas/readiness/scm/27a/inv27a/index.html",
       "source": "SCM Readiness \u2013 All Releases (archive)",
-      "category": "SCM",
-      "description": "Oracle Fusion Cloud Inventory Management 27A What's New"
+      "category": "SCM"
     },
     {
       "id": "https://docs.oracle.com/en/cloud/saas/readiness/scm/27a/order27a/index.html",
       "title": "Order Management What's New 27A",
       "url": "https://docs.oracle.com/en/cloud/saas/readiness/scm/27a/order27a/index.html",
       "source": "SCM Readiness \u2013 All Releases (archive)",
-      "category": "SCM",
-      "description": "Oracle Fusion Cloud Order Management 27A What's New"
+      "category": "SCM"
     },
     {
       "id": "https://docs.oracle.com/en/cloud/saas/readiness/scm/27a/plm27a/index.html",
       "title": "Product Lifecycle Management What's New 27A",
       "url": "https://docs.oracle.com/en/cloud/saas/readiness/scm/27a/plm27a/index.html",
       "source": "SCM Readiness \u2013 All Releases (archive)",
-      "category": "SCM",
-      "description": "Oracle Fusion Cloud Product Lifecycle Management 27A What's New"
+      "category": "SCM"
     },
     {
       "id": "https://docs.oracle.com/en/cloud/saas/readiness/scm/27a/proc27a/index.html",
       "title": "Procurement What's New 27A",
       "url": "https://docs.oracle.com/en/cloud/saas/readiness/scm/27a/proc27a/index.html",
       "source": "ERP Readiness \u2013 All Releases (archive)",
-      "category": "SCM",
-      "description": "Oracle Fusion Cloud Procurement 27A What's New"
+      "category": "SCM"
     },
     {
       "id": "https://docs.oracle.com/en/cloud/saas/readiness/scm/27a/scp27a/index.html",
       "title": "Supply Planning What's New 27A",
       "url": "https://docs.oracle.com/en/cloud/saas/readiness/scm/27a/scp27a/index.html",
       "source": "SCM Readiness \u2013 All Releases (archive)",
-      "category": "SCM",
-      "description": "Oracle Fusion Cloud Supply Planning 27A What's New"
+      "category": "SCM"
     },
     {
       "id": "https://docs.oracle.com/en/cloud/saas/readiness/scm/27a/sop27a/index.html",
       "title": "Sales and Operations Planning What's New 27A",
       "url": "https://docs.oracle.com/en/cloud/saas/readiness/scm/27a/sop27a/index.html",
       "source": "SCM Readiness \u2013 All Releases (archive)",
-      "category": "SCM",
-      "description": "Oracle Fusion Cloud Sales and Operations Planning 27A What's New"
+      "category": "SCM"
     }
   ]
 }
