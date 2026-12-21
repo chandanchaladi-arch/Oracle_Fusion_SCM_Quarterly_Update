@@ -1,16 +1,15 @@
 Oracle Fusion Cloud AI-Tagged Features — Latest Update Summary
-(2026-11-29)
+(2026-12-21)
 
 • Demand Management: 3 feature(s)
-• Financials: 19 feature(s)
-• Inventory Management: 5 feature(s)
-• Order Management: 2 feature(s)
-• Procurement: 7 feature(s)
-• Product Lifecycle Management: 1 feature(s)
+• Financials: 7 feature(s)
+• Inventory Management: 1 feature(s)
+• Order Management: 3 feature(s)
+• Procurement: 10 feature(s)
 • Project Management: 3 feature(s)
-• Sales and Operations Planning: 3 feature(s)
+• Sales and Operations Planning: 2 feature(s)
 • Self Service Financials: 2 feature(s)
 • Supply Planning: 1 feature(s)
 
-Total: 46 feature(s) across 10 area(s).
+Total: 32 feature(s) across 9 area(s).
 Full details attached.

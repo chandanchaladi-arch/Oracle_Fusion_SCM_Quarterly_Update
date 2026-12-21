@@ -1,7 +1,7 @@
 Oracle Fusion Cloud PPM — Latest Update Summary
-(2026-11-29)
+(2026-12-21)
 
-• Project Management: 11 feature(s)
+• Project Management: 13 feature(s)
 
-Total: 11 feature(s) across 1 area(s).
+Total: 13 feature(s) across 1 area(s).
 Full details attached.

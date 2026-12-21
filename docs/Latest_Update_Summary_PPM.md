@@ -1,21 +1,23 @@
 # Oracle Fusion Cloud PPM — Latest Update Summary
 
-_Generated from the current readiness snapshot (2026-11-29T15:13:40.760718+00:00)._
+_Generated from the current readiness snapshot (2026-12-21T14:28:41.557714+00:00)._
 
-## Project Management What's New 26D
+## Project Management What's New 27A
 
-[Full documentation](https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/ppm26d/index.html)
+[Full documentation](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/index.html)
 
 | Area | Feature | Impact | Action to Enable |
 |---|---|---|---|
-| Billing and Revenue Management | [Ingest Contract Documents Using AI](https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/ppm26d/26D-ppm-wn-f51040.htm#ppm26d-f51040) | None | Setup Required |
-| Billing and Revenue Management | [Prevent data discrepancies between Project Contracts and Revenue Management](https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/ppm26d/26D-ppm-wn-f50964.htm#ppm26d-f50964) | None | Service Request Required |
-| Billing and Revenue Management | [Prevent deletion of project intercompany and interproject invoices pending completion in Payables](https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/ppm26d/26D-ppm-wn-f50902.htm#ppm26d-f50902) | None | Service Request Required |
-| Billing and Revenue Management | [Selected Contracts Bug Fixes in This Update](https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/ppm26d/26D-ppm-wn-f50747.htm#ppm26d-f50747) | Small scale | Potential Setup |
-| Cost Management and Control | [Payroll encumbrance distribution to Projects](https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/ppm26d/26D-ppm-wn-f50625.htm#ppm26d-f50625) | None | Setup Required |
-| Cost Management and Control | [Additional accounting sources for non-project labor costs](https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/ppm26d/26D-ppm-wn-f51234.htm#ppm26d-f51234) | Small scale | None |
-| Grant Management | [Updated labor schedule management pages](https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/ppm26d/26D-ppm-wn-f50627.htm#ppm26d-f50627) | None | Opt In |
-| Planning, Scheduling, and Forecasting | [Track progress with task output quantities](https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/ppm26d/26D-ppm-wn-f50628.htm#ppm26d-f50628) | None | Opt In |
-| Project Financial Control Agents | [Billing Operations Workspace for billing readiness and dispute resolution](https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/ppm26d/26D-ppm-wn-f51329.htm#ppm26d-f51329) | None | Setup Required |
-| Project Financial Control Agents | [Project Financial Control Agents](https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/ppm26d/26D-ppm-wn-f50626.htm#ppm26d-f50626) | None | Setup Required |
-| Project Planning Agents | [Project Planning Workspace for project initiation and budget planning](https://docs.oracle.com/en/cloud/saas/readiness/erp/26d/ppm26d/26D-ppm-wn-f50631.htm#ppm26d-f50631) | None | Setup Required |
+| Billing and Revenue Management | [Billing using a schedule of values](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/27A-ppm-wn-f52287.htm#ppm27a-f52287) | None | Opt In plus Setup |
+| Billing and Revenue Management | [Consolidated billing for Project Management](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/27A-ppm-wn-f52668.htm#ppm27a-f52668) | None | Setup Required |
+| Billing and Revenue Management | [Contract Summarization Enhancement](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/27A-ppm-wn-f52678.htm#ppm27a-f52678) | None | Setup Required |
+| Billing and Revenue Management | [Intake Request for Contracts](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/27A-ppm-wn-f51603.htm#ppm27a-f51603) | None | Setup Required |
+| Billing and Revenue Management | [Support Custom Attributes and Establish Contract Relationships during Contract Ingestion](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/27A-ppm-wn-f51604.htm#ppm27a-f51604) | None | Setup Required |
+| Billing and Revenue Management | [Contract AI Home Page](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/27A-ppm-wn-f51992.htm#ppm27a-f51992) | Small scale | None |
+| Planning, Scheduling, and Forecasting | [Enhanced project planning experience](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/27A-ppm-wn-f52288.htm#ppm27a-f52288) | None | Opt In |
+| Planning, Scheduling, and Forecasting | [Planning and analysis using cost codes](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/27A-ppm-wn-f52291.htm#ppm27a-f52291) | None | Opt In plus Setup |
+| Planning, Scheduling, and Forecasting | [Planning using work packages](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/27A-ppm-wn-f52290.htm#ppm27a-f52290) | None | Opt In |
+| Project Financial Control Agents | [Billing Operations Workspace for resolving missing bill rates](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/27A-ppm-wn-f52870.htm#ppm27a-f52870) | None | Setup Required |
+| Project Financial Control Agents | [Project Financial Operations Workspace](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/27A-ppm-wn-f52286.htm#ppm27a-f52286) | None | Setup Required |
+| Project Planning Agents | [Project Delivery Assurance Workspace](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/27A-ppm-wn-f52292.htm#ppm27a-f52292) | None | Setup Required |
+| Resource Management | [Enhanced resource planning experience](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/27A-ppm-wn-f52289.htm#ppm27a-f52289) | None | Opt In |

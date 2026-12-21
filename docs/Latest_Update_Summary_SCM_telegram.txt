@@ -1,13 +1,13 @@
 Oracle Fusion Cloud SCM — Latest Update Summary
-(2026-11-29)
+(2026-12-21)
 
-• Demand Management: 49 feature(s)
-• Inventory Management: 59 feature(s)
-• Order Management: 42 feature(s)
-• Procurement: 61 feature(s)
-• Product Lifecycle Management: 18 feature(s)
-• Sales and Operations Planning: 32 feature(s)
-• Supply Planning: 37 feature(s)
+• Demand Management: 44 feature(s)
+• Inventory Management: 77 feature(s)
+• Order Management: 60 feature(s)
+• Procurement: 82 feature(s)
+• Product Lifecycle Management: 32 feature(s)
+• Sales and Operations Planning: 24 feature(s)
+• Supply Planning: 38 feature(s)
 
-Total: 298 feature(s) across 7 area(s).
+Total: 357 feature(s) across 7 area(s).
 Full details attached.
