@@ -1,6 +1,6 @@
 # Oracle Fusion Cloud PPM — Latest Update Summary
 
-_Generated from the current readiness snapshot (2026-12-21T14:28:41.557714+00:00)._
+_Generated from the current readiness snapshot (2026-12-31T13:59:06.358470+00:00)._
 
 ## Project Management What's New 27A
 
@@ -8,6 +8,10 @@ _Generated from the current readiness snapshot (2026-12-21T14:28:41.557714+00:00
 
 | Area | Feature | Impact | Action to Enable |
 |---|---|---|---|
+| Agentic Home | [Manage project assets and asset lines on the agentic home](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/27A-ppm-wn-f53416.htm#ppm27a-f53416) | Small scale | Potential Setup |
+| Agentic Home | [Manage project billing on the agentic home](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/27A-ppm-wn-f53457.htm#ppm27a-f53457) | Small scale | Potential Setup |
+| Agentic Home | [Manage project costs and commitments on the agentic home](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/27A-ppm-wn-f53474.htm#ppm27a-f53474) | Small scale | Potential Setup |
+| Agentic Home | [Plan and manage projects on the agentic home](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/27A-ppm-wn-f53428.htm#ppm27a-f53428) | Small scale | Potential Setup |
 | Billing and Revenue Management | [Billing using a schedule of values](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/27A-ppm-wn-f52287.htm#ppm27a-f52287) | None | Opt In plus Setup |
 | Billing and Revenue Management | [Consolidated billing for Project Management](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/27A-ppm-wn-f52668.htm#ppm27a-f52668) | None | Setup Required |
 | Billing and Revenue Management | [Contract Summarization Enhancement](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/ppm27a/27A-ppm-wn-f52678.htm#ppm27a-f52678) | None | Setup Required |

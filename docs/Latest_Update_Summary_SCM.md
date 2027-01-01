@@ -1,6 +1,6 @@
 # Oracle Fusion Cloud SCM — Latest Update Summary
 
-_Generated from the current readiness snapshot (2026-12-21T14:28:41.557714+00:00)._
+_Generated from the current readiness snapshot (2026-12-31T13:59:06.358470+00:00)._
 
 ## Demand Management What's New 27A
 

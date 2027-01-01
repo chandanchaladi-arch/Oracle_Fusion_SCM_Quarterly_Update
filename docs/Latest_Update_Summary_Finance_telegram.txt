@@ -1,11 +1,11 @@
 Oracle Fusion Cloud Finance — Latest Update Summary
-(2026-12-21)
+(2026-12-31)
 
 • General Ledger: 0 feature(s)
-• Accounts Payable: 0 feature(s)
-• Accounts Receivable: 7 feature(s)
+• Accounts Payable: 1 feature(s)
+• Accounts Receivable: 9 feature(s)
 • Fixed Assets: 8 feature(s)
-• Cash Management: 12 feature(s)
+• Cash Management: 13 feature(s)
 
-Total: 27 feature(s) across 5 area(s).
+Total: 31 feature(s) across 5 area(s).
 Full details attached.

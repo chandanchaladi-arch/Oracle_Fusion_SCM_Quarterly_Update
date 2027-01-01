@@ -1,6 +1,6 @@
 # Oracle Fusion Cloud Finance — Latest Update Summary
 
-_Generated from the current readiness snapshot (2026-12-21T14:28:41.557714+00:00)._
+_Generated from the current readiness snapshot (2026-12-31T13:59:06.358470+00:00)._
 
 ## Financials What's New 27A
 
@@ -14,11 +14,14 @@ _Generated from the current readiness snapshot (2026-12-21T14:28:41.557714+00:00
 | Asset Acquisition, Maintenance, and Lease | Fixed Assets | [Expense Lease Inquiry Agent](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52325.htm#fins27a-f52325) | None | Setup Required |
 | Asset Acquisition, Maintenance, and Lease | Fixed Assets | [Lease creation and activation using a REST API](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52327.htm#fins27a-f52327) | Small scale | Potential Setup |
 | Asset Acquisition, Maintenance, and Lease | Fixed Assets | [Lease reassessments](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52326.htm#fins27a-f52326) | None | Opt In |
-| Asset Acquisition, Maintenance, and Lease | Fixed Assets | [Partial transfer of asset from one book to another book](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f53088.htm#fins27a-f53088) | Small scale | Potential Setup |
 | Asset Acquisition, Maintenance, and Lease | Fixed Assets | [Revenue lease miscellaneous payments](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52322.htm#fins27a-f52322) | None | Opt In plus Setup |
+| Asset Acquisition, Maintenance, and Lease | Fixed Assets | [Fixed asset unit transfer to another asset](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f53088.htm#fins27a-f53088) | Small scale | None |
 | Bill Management | Accounts Receivable | [Attachments in Bill Management](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52242.htm#fins27a-f52242) | Small scale | Potential Setup |
+| Billing Agent | Accounts Receivable | [Billing Operations Workspace for dispute pattern and trend analysis](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f53475.htm#fins27a-f53475) | Small scale | Potential Setup |
 | Billing Agent | Accounts Receivable | [Billing Operations Workspace for resolving missing bill rates](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52870.htm#fins27a-f52870) | None | Setup Required |
+| Cash Processing Agent | Cash Management | [Cash Application Workspace](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52701.htm#fins27a-f52701) | None | Setup Required |
 | Cash Processing Agent | Cash Management | [Remittance Batch Approval Assistant](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52860.htm#fins27a-f52860) | None | Setup Required |
+| Collections Agent | Accounts Receivable | [Collector Workspace for risk prioritization and adaptive strategies](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52700.htm#fins27a-f52700) | None | Setup Required |
 | Embedded Banking Configurations | Cash Management | [Partner File Processing Status Assistant](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52561.htm#fins27a-f52561) | None | Opt In |
 | Payment Processing | Cash Management | [Maturity date calculation as month end or fixed date](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52371.htm#fins27a-f52371) | Small scale | Potential Setup |
 | Payment Processing | Cash Management | [Role based unmasking of bank account digits](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52336.htm#fins27a-f52336) | None | Setup Required |
@@ -27,6 +30,7 @@ _Generated from the current readiness snapshot (2026-12-21T14:28:41.557714+00:00
 | Revenue Management | Accounts Receivable | [Revenue recognition for provisioned services](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52347.htm#fins27a-f52347) | Small scale | Potential Setup |
 | Revenue Management | Accounts Receivable | [Satisfaction measurement model control for revenue recognition](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52348.htm#fins27a-f52348) | None | REST APIs |
 | Revenue Management | Accounts Receivable | [Periodic usage true-up revenue recognition](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52406.htm#fins27a-f52406) | Small scale | None |
+| Touchless Payables | Accounts Payable | [Supplier invoice upload and review](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52370.htm#fins27a-f52370) | None | Setup Required |
 | U.S. Federal Treasury Reporting and Interfaces | Cash Management | [Federal Finance Charge Configuration Assistant](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52475.htm#fins27a-f52475) | None | Setup Required |
 | U.S. Federal Treasury Reporting and Interfaces | Cash Management | [Federal Receivables finance charges generation](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52474.htm#fins27a-f52474) | None | Setup Required |
 | U.S. Federal Treasury Reporting and Interfaces | Cash Management | [Federal receipt generation and application](https://docs.oracle.com/en/cloud/saas/readiness/erp/27a/fins27a/27A-fin-wn-f52472.htm#fins27a-f52472) | None | Setup Required |
